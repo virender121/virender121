@@ -1,24 +1,19 @@
-
-
 <h1 align="center">Hi 👋, I'm Pankaj</h1>
-<p align="start">Pankaj is a full-stack, python django developer with an acute interest in the offensive side of security. Whether building something new or finding the cracks to break in, there is always a solution to be found; even if it requires learning something entirely new. If you can improve/automate something, do it, and if you've put the effort in to do so, open-source it and share it with everyone else.</p>
+<h3 align="center">A backend developer having fun with python and llms, doing stoopid stuff</h3>
 
-<p align="start" >When not hacking and coding, Pankaj can be found snowboarding the peaks of Himalayas, cruising on his longboard, floating around underwater, or just finding the most efficient path between A and B (even if that's over walls). Life is short. Do the things you love, embrace the unknown, live your dreams, and share your passion.</p>
+<p align="center">
+  <img width="500px" src="https://i.pinimg.com/736x/80/70/60/807060a1463c9efc6f391a04ec67d37f.jpg" />
+</p>
 
-<img align="right" alt="coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif"/>
+<p>
+  
+  <img width="10%" src="https://github.com/sepgh/testudo/blob/main/.docs/assets/Testudo.png" align="left" />
+  
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=virender121&label=Profile%20views&color=0e75b6&style=flat" alt="virender121" /> </p>
-
-### 🛠️ Currently Building
-
-🚀 I’m currently building something exciting —  
-**[BrunHaus Marketplace](https://brunhaus.com)** — a modern local marketplace built to buy and sell products easily, with a focus on simplicity, trust, and community-driven listings.
-
-- 💬 Ask me about **React.js**, **Django**, **LLM's**, **Generative AI**
-
-- 📫 How to reach me **panku6688t@gmail.com**
-
-- ⚡ Fun fact **I think I am funny🤔🤷‍♂️**
+<p>
+  Not much more to say! Bye!
+</p>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
